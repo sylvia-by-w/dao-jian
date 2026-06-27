@@ -1,0 +1,16 @@
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: 'Noto Serif SC', 'Songti SC', STSong, Georgia, serif;
+  background: #F7F3EC;
+  color: #2C2418;
+  min-height: 100vh;
+}

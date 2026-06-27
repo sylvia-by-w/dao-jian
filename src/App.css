@@ -1,0 +1,527 @@
+/* ── 基础 ── */
+.app-root {
+  min-height: 100vh;
+  --text-color: #2C2418;
+  --accent-color: #9E8B6E;
+}
+
+/* ── 通用页面 ── */
+.page {
+  min-height: 100vh;
+  padding-bottom: 80px;
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.page-title {
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  color: var(--accent-color);
+  padding: 3rem 2rem 1.5rem;
+  text-align: center;
+}
+
+/* ── 底部导航 ── */
+.bottom-nav {
+  position: fixed;
+  bottom: 0; left: 0; right: 0;
+  height: 60px;
+  background: #F7F3EC;
+  border-top: 0.5px solid #D8CEB8;
+  display: flex;
+  align-items: center;
+}
+
+.nav-item {
+  flex: 1;
+  height: 100%;
+  border: none;
+  background: transparent;
+  font-family: 'Noto Serif SC', 'Songti SC', STSong, Georgia, serif;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  color: #B0A080;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.nav-item:hover  { color: var(--accent-color); }
+.nav-active      { color: var(--text-color) !important; }
+
+/* ── 开屏 ── */
+.opening {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 2rem 80px;
+  animation: fadeIn 1.8s ease;
+}
+
+.date {
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  color: var(--accent-color);
+  margin-bottom: 2.5rem;
+}
+
+.line-deco {
+  width: 1px;
+  height: 32px;
+  background: #C8BAA0;
+  margin-bottom: 2.5rem;
+  animation: growLine 1s ease 0.6s both;
+}
+
+@keyframes growLine {
+  from { height: 0; opacity: 0; }
+  to   { height: 32px; opacity: 1; }
+}
+
+.classic {
+  text-align: center;
+  max-width: 320px;
+  margin-bottom: 2.8rem;
+}
+
+.source {
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  color: var(--accent-color);
+  margin-bottom: 1.2rem;
+}
+
+.quote {
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 2;
+  letter-spacing: 0.1em;
+  color: var(--text-color);
+  margin-bottom: 1.4rem;
+}
+
+.translation {
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 2.1;
+  letter-spacing: 0.05em;
+  color: #7A6A52;
+}
+
+.divider {
+  width: 180px;
+  height: 0.5px;
+  background: #C8BAA0;
+  margin-bottom: 1.8rem;
+}
+
+.yiji {
+  display: flex;
+  gap: 2.5rem;
+  align-items: stretch;
+  margin-bottom: 2rem;
+}
+
+.yi-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.col-label {
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  color: var(--accent-color);
+}
+
+.col-dot {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: #C8BAA0;
+}
+
+.col-item {
+  font-size: 13px;
+  font-weight: 300;
+  letter-spacing: 0.1em;
+  color: var(--text-color);
+  line-height: 1.9;
+}
+
+.yiji-sep {
+  width: 0.5px;
+  background: #C8BAA0;
+  align-self: stretch;
+}
+
+.festival {
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  color: var(--accent-color);
+}
+
+/* ── 浏览 / 收藏 ── */
+.browse-page {
+  padding: 0 0 80px;
+}
+
+.quote-list {
+  padding: 0 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.quote-card {
+  padding: 1.8rem 0;
+  border-bottom: 0.5px solid #D8CEB8;
+}
+
+.card-source {
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  color: var(--accent-color);
+  margin-bottom: 1rem;
+}
+
+.card-quote {
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 2;
+  letter-spacing: 0.08em;
+  color: var(--text-color);
+  margin-bottom: 0.8rem;
+}
+
+.card-translation {
+  font-size: 12px;
+  font-weight: 300;
+  line-height: 2;
+  letter-spacing: 0.04em;
+  color: #7A6A52;
+  margin-bottom: 1rem;
+}
+
+.save-btn {
+  font-family: 'Noto Serif SC', 'Songti SC', STSong, Georgia, serif;
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  border: 0.5px solid #C8BAA0;
+  background: transparent;
+  color: #B0A080;
+  padding: 4px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.save-btn:hover { border-color: var(--accent-color); color: var(--accent-color); }
+.save-btn.saved { border-color: var(--text-color); color: var(--text-color); }
+
+/* ── 空状态 ── */
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 50vh;
+  gap: 1rem;
+}
+
+.empty-text {
+  font-size: 16px;
+  font-weight: 300;
+  letter-spacing: 0.15em;
+  color: #C8BAA0;
+}
+
+.empty-sub {
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: #C8BAA0;
+  text-align: center;
+  line-height: 2;
+}
+
+/* ── 文化 ── */
+.culture-page { padding: 0 0 80px; }
+
+.culture-tabs {
+  display: flex;
+  border-bottom: 0.5px solid #D8CEB8;
+  padding: 0 1.5rem;
+  margin-bottom: 0;
+}
+
+.culture-tab {
+  font-family: 'Noto Serif SC', 'Songti SC', STSong, Georgia, serif;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  border: none;
+  background: transparent;
+  color: #B0A080;
+  padding: 0.8rem 1.2rem;
+  cursor: pointer;
+  border-bottom: 1.5px solid transparent;
+  margin-bottom: -0.5px;
+  transition: all 0.2s;
+}
+
+.culture-tab:hover { color: var(--accent-color); }
+.culture-tab-active { color: var(--text-color) !important; border-bottom-color: var(--text-color); }
+
+.culture-content {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.culture-card {
+  border: 0.5px solid #D8CEB8;
+  border-radius: 10px;
+  padding: 1.2rem;
+}
+
+.card-primary { border-color: var(--accent-color); }
+
+.culture-card-header {
+  margin-bottom: 0.8rem;
+}
+
+.culture-card-name {
+  font-size: 15px;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  color: var(--text-color);
+  margin-bottom: 3px;
+}
+
+.culture-card-meta {
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  color: var(--accent-color);
+}
+
+.culture-card-desc {
+  font-size: 12px;
+  font-weight: 300;
+  line-height: 2;
+  letter-spacing: 0.04em;
+  color: #7A6A52;
+}
+
+.primary-badge {
+  display: inline-block;
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  border: 0.5px solid var(--accent-color);
+  color: var(--accent-color);
+  padding: 2px 8px;
+  border-radius: 20px;
+  margin-top: 0.8rem;
+}
+
+/* ── 时间轴 ── */
+.timeline { padding: 0.5rem 0; }
+
+.tl-item {
+  display: flex;
+  gap: 14px;
+  padding-bottom: 0;
+}
+
+.tl-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+  width: 80px;
+}
+
+.tl-year {
+  font-size: 9px;
+  letter-spacing: 0.06em;
+  color: var(--accent-color);
+  text-align: center;
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
+
+.tl-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  border: 0.5px solid var(--accent-color);
+  background: #F7F3EC;
+  flex-shrink: 0;
+}
+
+.tl-line {
+  width: 0.5px;
+  flex: 1;
+  min-height: 30px;
+  background: #D8CEB8;
+  margin: 4px 0;
+}
+
+.tl-content {
+  padding-bottom: 1.8rem;
+  flex: 1;
+}
+
+.tl-title {
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  color: var(--text-color);
+  margin-bottom: 5px;
+  line-height: 1.6;
+}
+
+.tl-desc {
+  font-size: 11px;
+  font-weight: 300;
+  letter-spacing: 0.03em;
+  color: #7A6A52;
+  line-height: 1.9;
+}
+
+/* ── 流派 ── */
+.sect-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 0.8rem 0 0.6rem;
+}
+
+.sect-tag {
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  padding: 2px 8px;
+  border-radius: 20px;
+  border: 0.5px solid #D8CEB8;
+  color: #9A8A70;
+}
+
+.sect-temple {
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  color: var(--accent-color);
+  margin-top: 0.5rem;
+}
+
+/* ── 节日 ── */
+.fest-group { margin-bottom: 1.5rem; }
+
+.fest-group-title {
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  color: var(--accent-color);
+  margin-bottom: 0.7rem;
+  padding-bottom: 6px;
+  border-bottom: 0.5px solid #D8CEB8;
+}
+
+.fest-item {
+  display: flex;
+  gap: 1rem;
+  padding: 0.7rem 0;
+  border-bottom: 0.5px solid #EDE6D8;
+}
+
+.fest-date {
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  color: var(--accent-color);
+  min-width: 80px;
+  flex-shrink: 0;
+  padding-top: 1px;
+}
+
+.fest-name {
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  color: var(--text-color);
+  margin-bottom: 2px;
+  font-weight: 400;
+}
+
+.fest-desc {
+  font-size: 10px;
+  letter-spacing: 0.03em;
+  color: #9A8A70;
+  line-height: 1.7;
+  font-weight: 300;
+}
+
+/* ── 设置 ── */
+.settings-page { padding: 0 1.5rem 80px; }
+
+.settings-section {
+  padding: 1.5rem 0;
+  border-bottom: 0.5px solid #D8CEB8;
+}
+
+.settings-label {
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  color: var(--accent-color);
+  margin-bottom: 0.9rem;
+}
+
+.settings-value {
+  font-size: 12px;
+  font-weight: 300;
+  letter-spacing: 0.05em;
+  color: #7A6A52;
+  line-height: 1.9;
+}
+
+.theme-picker {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 0.7rem;
+}
+
+.theme-dot {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: transform 0.15s, border-color 0.2s;
+}
+
+.theme-dot:hover { transform: scale(1.1); }
+.theme-dot-active { border-color: #C8BAA0 !important; }
+
+.settings-hint {
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  color: #B0A080;
+}
+
+/* ── 深色模式 ── */
+@media (prefers-color-scheme: dark) {
+  body { background: #1A1F1C; color: #D0E4D4; }
+  .bottom-nav { background: #1A1F1C; border-top-color: #2E4A38; }
+  .nav-item { color: #4A6A50; }
+  .translation, .card-translation, .tl-desc, .culture-card-desc,
+  .col-item, .settings-value, .fest-desc { color: #7A9A80; }
+  .divider, .line-deco, .yiji-sep, .col-dot,
+  .quote-card, .culture-card, .settings-section,
+  .fest-item, .fest-group-title { border-color: #2E4A38; }
+  .tl-dot { background: #1A1F1C; }
+  .tl-line { background: #2E4A38; }
+  .sect-tag { border-color: #2E4A38; color: #6A8A70; }
+  .save-btn { border-color: #2E4A38; color: #6A8A70; }
+  .empty-text, .empty-sub { color: #3A5A40; }
+  .culture-tab { color: #4A6A50; }
+  .theme-dot-active { border-color: #5A9A6A !important; }
+}
