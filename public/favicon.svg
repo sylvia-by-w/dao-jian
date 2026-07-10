@@ -1,6 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
-  <!-- 道间 logo — 门中一线 (gate with a line of light, 间 = 门 + 日) -->
-  <line x1="65" y1="35" x2="65" y2="165" stroke="#2B2B28" stroke-width="6" stroke-linecap="round"/>
-  <line x1="135" y1="35" x2="135" y2="165" stroke="#2B2B28" stroke-width="6" stroke-linecap="round"/>
-  <line x1="80" y1="100" x2="120" y2="100" stroke="#A63A2A" stroke-width="5" stroke-linecap="round"/>
+  <!-- 道间 logo — 线圈太极 (outline taiji, no fill) -->
+  <circle cx="100" cy="100" r="70" fill="none" stroke="#2B2B28" stroke-width="4.5"/>
+  <path d="M100,30 A35,35 0 0,1 100,100 A35,35 0 0,0 100,170"
+        fill="none" stroke="#2B2B28" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="100" cy="65" r="4.5" fill="#A63A2A"/>
+  <circle cx="100" cy="135" r="4.5" fill="#A63A2A"/>
 </svg>
